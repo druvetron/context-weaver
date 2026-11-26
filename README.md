@@ -1,5 +1,7 @@
 # 🧵 Context Weaver
 
+![Context Weaver PR Report Example](bot-demo.png)
+
 GitHub webhook bot that analyzes every PR diff, scores risk, stores metadata in Postgres, and posts (or updates) a context report comment on the PR.
 
 ## Run
